@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaviya Industries</title>
+  <meta name="description" content="Kaviya Industries - Quality products & services" />
+  <style>
+    :root{--accent:#0b78d1;--bg:#f6f8fb;--card:#ffffff;--muted:#6b7280;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#111;font-family:inherit;line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(11,120,209,0.12), rgba(11,120,209,0.04));padding:18px 24px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:var(--card);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);box-shadow:0 6px 18px rgba(11,120,209,0.06)}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{max-width:1100px;margin:36px auto;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.85));border-radius:12px;display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;box-shadow:0 10px 30px rgba(15,23,42,0.06)}
+    .hero h1{margin:0;font-size:28px;color:#0f172a}
+    .lead{color:var(--muted);margin:12px 0}
+    .cta{display:flex;gap:12px;margin-top:12px}
+    .btn{padding:12px 18px;border-radius:8px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(15,23,42,0.06);color:var(--accent)}
+    .card{background:var(--card);padding:18px;border-radius:10px}
+    .services{max-width:1100px;margin:18px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:0 12px}
+    .service h3{margin:6px 0 0 0}
+    section.about, section.contact{max-width:1100px;margin:18px auto;padding:18px}
+    footer{margin-top:28px;padding:20px;text-align:center;color:var(--muted)}
+    form{display:grid;gap:8px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">KI</div>
+      <div>
+        <div style="font-weight:800">Kaviya Industries</div>
+        <div style="font-size:12px;color:var(--muted)">Quality • Reliability • Trust</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Manufacturing excellence with modern engineering</h1>
+        <p class="lead">Kaviya Industries provides high-quality components and turnkey solutions for industrial clients. From design to delivery — precision at every step.</p>
+        <div class="cta">
+          <button class="btn btn-primary" onclick="scrollToContact()">Request Quotation</button>
+          <button class="btn btn-ghost" onclick="downloadBrochure()">Download Brochure (PDF)</button>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:20px">
+          <div class="card" style="flex:1">
+            <strong>Years of Experience</strong>
+            <div style="color:var(--muted);margin-top:6px">15+ Years delivering industry-grade components</div>
+          </div>
+          <div class="card" style="flex:1">
+            <strong>ISO Certified</strong>
+            <div style="color:var(--muted);margin-top:6px">Committed to quality management and continuous improvement</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>Quick Contact</h3>
+        <div style="color:var(--muted);font-size:14px">Call us: <strong id="phone">+91 98765 43210</strong></div>
+        <div style="color:var(--muted);font-size:14px">Email: <strong id="email">info@kaviyaindustries.com</strong></div>
+        <div style="margin-top:12px">
+          <button class="btn btn-primary" onclick="scrollToContact()">Send Message</button>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="about card">
+      <h2>About Kaviya Industries</h2>
+      <p style="color:var(--muted)">Founded to deliver reliable manufacturing services, Kaviya Industries specialises in precision fabrication, assembly, and testing. We work with clients across automotive, electronics, and industrial sectors.</p>
+    </section>
+
+    <section id="services" class="services">
+      <div class="service card">
+        <h3>Custom Fabrication</h3>
+        <p style="color:var(--muted)">Sheet metal, CNC machining, and finishing with tight tolerances.</p>
+      </div>
+      <div class="service card">
+        <h3>Product Assembly</h3>
+        <p style="color:var(--muted)">Sub-assembly, final assembly, and quality inspection services.</p>
+      </div>
+      <div class="service card">
+        <h3>Testing & QC</h3>
+        <p style="color:var(--muted)">In-house testing labs and ISO-traceable test reports.</p>
+      </div>
+      <div class="service card">
+        <h3>Supply Chain</h3>
+        <p style="color:var(--muted)">Material sourcing, vendor management, and just-in-time delivery.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact card">
+      <h2>Contact Us</h2>
+      <p style="color:var(--muted)">Fill the form below and we will get back to you within 24 business hours.</p>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="emailInput" placeholder="Your email" required />
+        <input type="tel" id="phoneInput" placeholder="Phone number" />
+        <textarea id="message" placeholder="Message" rows="5" required></textarea>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-primary" type="submit">Send</button>
+          <button class="btn btn-ghost" type="button" onclick="printContact()">Print</button>
+        </div>
+        <div id="formMsg" style="color:green;margin-top:8px;display:none">Thanks — your message has been prepared for sending.</div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Kaviya Industries — All rights reserved.
+  </footer>
+
+  <script>
+    // Replace these placeholders with real details
+    const company = {
+      name: 'Kaviya Industries',
+      phone: '+91 98765 43210',
+      email: 'info@kaviyaindustries.com'
+    };
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('phone').textContent = company.phone;
+    document.getElementById('email').textContent = company.email;
+
+    function scrollToContact(){
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    }
+
+    function downloadBrochure(){
+      // Placeholder: you can generate a PDF on server or link to a static brochure.pdf
+      alert('Replace this with a link to your PDF brochure (e.g., /assets/brochure.pdf)');
+    }
+
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('emailInput').value;
+      const phone = document.getElementById('phoneInput').value;
+      const message = document.getElementById('message').value;
+
+      // Simple client-side: open default mail client using mailto (no server required)
+      const subject = encodeURIComponent('Website enquiry from ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nPhone: '+phone+'\nEmail: '+email+'\n\nMessage:\n'+message);
+      const mailto = `mailto:${company.email}?subject=${subject}&body=${body}`;
+      // Uncomment to open mail client
+      // window.location.href = mailto;
+
+      // Show confirmation (for a production site, call your backend API or use Formspree/Netlify forms)
+      const msg = document.getElementById('formMsg');
+      msg.style.display = 'block';
+      msg.textContent = 'Message prepared for sending via your email client. (Or configure a backend to collect form submissions.)';
+    }
+
+    function printContact(){
+      window.print();
+    }
+  </script>
+
+  <!--
+    NOTE: This is a single-file static website starter.
+    To make this production-ready:
+      1) Replace placeholder phone/email/logo with real values.
+      2) Host an assets folder for images and brochure.pdf.
+      3) For contact form: integrate Formspree, Netlify Forms, or your backend API.
+         Example Formspree: set form action="https://formspree.io/f/yourformid" method="POST"
+      4) Add SEO meta tags and structured data if required.
+  -->
+</body>
+</html>
